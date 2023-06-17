@@ -1,4 +1,6 @@
-> Julian dates (abbreviated JD) are simply **a continuous count of days** and fractions since noon Universal Time on **January 1, 4713 BC** (on the Julian calendar). Almost 2.5 million days have transpired since this date. Julian dates are widely used as time variables within astronomical software.
+# Vấn đề chuyển đổi lịch Julian
+> Julian dates (abbreviated JD) are simply **a continuous count of days** and fractions since noon Universal Time on **January 1, 4713 BC** (on the 
+Julian calendar). Almost 2.5 million days have transpired since this date. Julian dates are widely used as time variables within astronomical software.
 >
 > _**navi.mil**_
 
