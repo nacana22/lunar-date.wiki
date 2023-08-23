@@ -4,7 +4,7 @@ Tiết khí thực chất là 24 điểm đặc biệt trên quỹ đạo của 
 
 ## Phân loại
 24 tiết khí ứng với 4 mùa xuân, hạ, thu, đông.  Mỗi mùa đều có 6 ngày tiết khí.
-- **`8`** tiết khí biểu thị sự ***nóng lạnh thay đổi*** cho nhau gồm: **`Lập xuân`**, **`Xuân phân`**; **`Lập hạ`**, **`Hạ chí`**; **`Lập thu`**, **`Thu phân`**; **`Lập đông`**, **`Đông chí`**
-- 5 tiết khí biểu thị nhiệt độ thay đổi gồm: Tiểu Thử, Đại Thử, Xử Thử, Tiểu Hàn, Đại Hàn.
-- 7 tiết khí biểu thị cho sự liên quan đến mưa, nước gồm: Vũ Thủy, Cốc Vũ, Bạch Lộ, Hàn Lộ, Sương Giáng, Tiểu Tuyết, Đại Tuyết.
-- 4 tiết khí biểu thị cho sự vật, hiện tượng gồm: Kinh Trập, Thanh Minh, Tiểu Mãn, Mang Chủng.
+- 8 tiết khí biểu thị sự ***nóng lạnh thay đổi*** cho nhau gồm: **`Lập Xuân`**, **`Xuân Phân`**; **`Lập Hạ`**, **`Hạ Chí`**; **`Lập Thu`**, **`Thu Phân`**; **`Lập Dông`**, **`Đông Chí`**
+- 5 tiết khí biểu thị ***nhiệt độ thay đổi*** gồm: **`Tiểu Thử`**, **`Đại Thử`**, **`Xử Thử`**, **`Tiểu Hàn`**, **`Đại Hàn`**.
+- 7 tiết khí biểu thị cho ***sự liên quan đến mưa, nước*** gồm: **`Vũ Thủy`**, **`Cốc Vũ`**, **`Bạch Lộ`**, **`Hàn Lộ`**, **`Sương Giáng`**, **`Tiểu Tuyết`**, **`Đại Tuyết`**.
+- 4 tiết khí biểu thị cho ***sự vật, hiện tượng*** gồm: **`Kinh Trập`**, **`Thanh Minh`**, **`Tiểu Mãn`**, **`Mang Chủng`**.
